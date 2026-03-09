@@ -1,0 +1,86 @@
+Request method:	POST
+Request URI:	https://api.restful-api.dev/objects
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "Macbook pro 17",
+    "data": {
+        "year": 1990,
+        "price": 120.9,
+        "model": "Intel core i10",
+        "size": "1.5TB"
+    }
+}
+HTTP/1.1 200 OK
+Date: Tue, 20 Jan 2026 15:29:54 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: cloudflare
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=I%2FbC%2BDNLKTYzGBVtYKrw8%2BNi%2FYGEwjHooL1wqMJ3AixXlr9jD5o22Pf7C8K1UkP4OuEXN9XSSzeWtd%2FzsWMj%2BNpSYSPRqGqu6P4L9t%2B4hHmDv50%3D"}]}
+Content-Encoding: gzip
+CF-RAY: 9c0f9c272b95dc50-FRA
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": "ff8081819782e69e019bdc06d4e61742",
+    "name": "Macbook pro 17",
+    "createdAt": "2026-01-20T15:29:53.894+00:00",
+    "data": {
+        "year": 1990,
+        "price": 120.9,
+        "model": "Intel core i10",
+        "size": "1.5TB"
+    }
+}
+Request method:	GET
+Request URI:	https://api.restful-api.dev/objects/ff8081819782e69e019bdc06d4e61742
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=ff8081819782e69e019bdc06d4e61742
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Tue, 20 Jan 2026 15:29:58 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: cloudflare
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=wk%2Br%2F7T4E9S0L82zYUARHSmvd3XWJ8UDfL57JnrREFOTaMsypN61nngdU1%2BZ8gTQy14HVNFFbTcDXU7v13Ah9a8xJxBYPJB4NGzqVEIyWFNYcfE%3D"}]}
+Content-Encoding: gzip
+CF-RAY: 9c0f9c40aeed3d14-FRA
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": "ff8081819782e69e019bdc06d4e61742",
+    "name": "Macbook pro 17",
+    "data": {
+        "year": 1990,
+        "price": 120.9,
+        "model": "Intel core i10",
+        "size": "1.5TB"
+    }
+}
